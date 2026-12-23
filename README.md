@@ -165,7 +165,7 @@ The program retrieves relevant playlist content and displays the generated answe
 ![RAG Answer](screenshots/rag_answer_only.png)
 
 ### 3. Handling Irrelevant Questions
-![Irrelevant Question Handling](screenshots/handle_irrelevant_question.png)
+![Irrelevant Question Handling](screenshots/error_msg.png)
 
 ## Important Notes
 
