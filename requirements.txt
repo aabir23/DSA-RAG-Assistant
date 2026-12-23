@@ -1,0 +1,9 @@
+
+youtube-transcript-api
+yt-dlp
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+faiss-cpu
+python-dotenv
